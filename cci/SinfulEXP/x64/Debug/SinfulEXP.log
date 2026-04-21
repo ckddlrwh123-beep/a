@@ -1,0 +1,65 @@
+﻿  imgui.cpp
+  imgui_demo.cpp
+  imgui_draw.cpp
+  imgui_impl_dx11.cpp
+  imgui_impl_win32.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  main.cpp
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\SDK.hpp(100,20): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\SDK.hpp(151,20): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\SDK.hpp(217,70): warning C4244: '인수': 'DWORD64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\SDK.hpp(245,70): warning C4244: '인수': 'DWORD64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Renderer.hpp(23,17): warning C4244: '초기화 중': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Target.hpp(2,10): warning C4067: 전처리기 지시문 다음에 예기치 않은 토큰이 있습니다. 줄 바꿈 문자가 필요합니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(346,20): error C2039: 'Hotkey': 'ImGui'의 멤버가 아닙니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(365,20): error C2039: 'Hotkey1': 'ImGui'의 멤버가 아닙니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(384,20): error C2039: 'Hotkey2': 'ImGui'의 멤버가 아닙니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(403,20): error C2039: 'Hotkey3': 'ImGui'의 멤버가 아닙니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(422,20): error C2039: 'Hotkey4': 'ImGui'의 멤버가 아닙니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(504,16): warning C4305: '-=': 'double'에서 'float'(으)로 잘립니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(528,47): warning C4838: 'double'에서 'const std::complex<float>'(으)로의 변환에는 축소 변환이 필요합니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(528,47): warning C4244: '인수': 'double'에서 'const std::complex<float>::_Ty'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(528,51): warning C4838: 'double'에서 'const std::complex<float>'(으)로의 변환에는 축소 변환이 필요합니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(528,51): warning C4244: '인수': 'double'에서 'const std::complex<float>::_Ty'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(528,55): warning C4838: 'double'에서 'const std::complex<float>'(으)로의 변환에는 축소 변환이 필요합니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(528,55): warning C4244: '인수': 'double'에서 'const std::complex<float>::_Ty'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(528,59): warning C4838: 'double'에서 'const std::complex<float>'(으)로의 변환에는 축소 변환이 필요합니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(528,59): warning C4244: '인수': 'double'에서 'const std::complex<float>::_Ty'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(528,63): warning C4838: 'double'에서 'const std::complex<float>'(으)로의 변환에는 축소 변환이 필요합니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(528,63): warning C4244: '인수': 'double'에서 'const std::complex<float>::_Ty'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(547,14): error C2712: 개체 해제 기능이 사용되는 함수에서는 __try를 사용할 수 없습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(594,103): warning C4244: '인수': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(594,52): warning C4244: '인수': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(595,128): warning C4244: '인수': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(595,91): warning C4244: '인수': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(595,54): warning C4244: '인수': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(613,19): warning C4804: '-=': 연산에 'bool' 형식을 사용하는 것은 안전하지 않습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(614,16): warning C4804: '-=': 연산에 'bool' 형식을 사용하는 것은 안전하지 않습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(615,24): warning C4804: '-=': 연산에 'bool' 형식을 사용하는 것은 안전하지 않습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(616,16): warning C4804: '-=': 연산에 'bool' 형식을 사용하는 것은 안전하지 않습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(646,16): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(677,16): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(686,139): warning C4305: '인수': 'double'에서 'float'(으)로 잘립니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(693,139): warning C4305: '인수': 'double'에서 'float'(으)로 잘립니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(714,16): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(812,16): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(844,16): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(848,20): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(630,14): error C2712: 개체 해제 기능이 사용되는 함수에서는 __try를 사용할 수 없습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(989,52): warning C4305: '인수': 'double'에서 'float'(으)로 잘립니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(994,52): warning C4305: '인수': 'double'에서 'float'(으)로 잘립니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(1007,52): warning C4305: '인수': 'double'에서 'float'(으)로 잘립니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(1007,46): warning C4305: '인수': 'double'에서 'float'(으)로 잘립니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(1013,42): warning C4305: '인수': 'double'에서 'float'(으)로 잘립니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(1082,13): error C2039: 'Hotkey': 'ImGui'의 멤버가 아닙니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(1084,13): error C2039: 'Hotkey1': 'ImGui'의 멤버가 아닙니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(1104,13): error C2039: 'Hotkey4': 'ImGui'의 멤버가 아닙니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(1107,13): error C2039: 'Hotkey2': 'ImGui'의 멤버가 아닙니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(1109,13): error C2039: 'Hotkey3': 'ImGui'의 멤버가 아닙니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(1154,129): warning C4244: '인수': 'float'에서 'DWORD'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(1154,79): warning C4244: '인수': 'float'에서 'DWORD'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(1170,123): warning C4244: '인수': 'float'에서 'DWORD'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(1170,76): warning C4244: '인수': 'float'에서 'DWORD'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+E:\오버워치2\SinfulEXP-Overwatch-2-Cheat-External-main\SinfulEXP Overwatch-2 Cheat\Overwatch.hpp(1255,13): warning C4477: 'printf' : 서식 문자열 '%p'에 'void *' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'ULONGLONG'입니다.
+  코드를 생성하고 있습니다...
