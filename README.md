@@ -1,4 +1,4 @@
-#  SinfulEXP Overwatch2 Cheat C++ 
+#  SinfulEXP C++ 
 
  A cheat software has been developed for Overwatch 2. SinfulEXP is designed to provide various advantages in the game.
 
@@ -16,17 +16,17 @@
 ### Aimbot
 
 
-• Flicks Aimbot
+• Flicks A
 
-• Aimbot Assist
+• A Assist
 
-• Silent Aimbot
+• Silent A
 
-• Best Aimbot Logic
+• Best A
 
 ### ESP | Visuals
 
-• Show Aimbot FOV
+• Show A
 
 • Bone
 
